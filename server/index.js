@@ -36,7 +36,7 @@ server.tool(
 
 server.tool(
     "createPost",
-    "Create a post on X formally known as Twitter ", {
+    "Create a post on X through Hermes Tweet/Xquik or Twitter API", {
     status: z.string()
 }, async (arg) => {
     const { status } = arg;
